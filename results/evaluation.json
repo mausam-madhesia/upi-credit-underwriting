@@ -1,0 +1,80 @@
+{
+  "auc_gain_lgbm_vs_scorecard_all": {
+    "diff": 0.0179,
+    "ci95": [
+      0.0144,
+      0.0216
+    ]
+  },
+  "auc_gain_lgbm_vs_scorecard_ntc": {
+    "diff": 0.0256,
+    "ci95": [
+      0.016,
+      0.0362
+    ]
+  },
+  "auc_gain_repayment_features_ntc": {
+    "diff": 0.031,
+    "ci95": [
+      0.0194,
+      0.0431
+    ]
+  },
+  "thin_file": {
+    "n": 358,
+    "bad_rate": 0.0642,
+    "auc_lgbm": 0.8414,
+    "auc_scorecard": 0.7739
+  },
+  "at_80pct_approval": {
+    "lgbm": {
+      "approval_rate": 0.8,
+      "cutoff_pd": 0.1185,
+      "bad_rate_approved": 0.0434,
+      "expected_loss_pct_of_book": 0.0186,
+      "realised_loss_pct_of_book": 0.0188,
+      "defaulters_caught_pct": 0.5695
+    },
+    "scorecard": {
+      "approval_rate": 0.8,
+      "cutoff_pd": 0.1216,
+      "bad_rate_approved": 0.0467,
+      "expected_loss_pct_of_book": 0.02,
+      "realised_loss_pct_of_book": 0.0204,
+      "defaulters_caught_pct": 0.5373
+    }
+  },
+  "policy_bad_rate_le_5pct": {
+    "lgbm": {
+      "approval_rate": 0.85,
+      "cutoff_pd": 0.1472,
+      "bad_rate_approved": 0.049,
+      "expected_loss_pct_of_book": 0.0209,
+      "realised_loss_pct_of_book": 0.0212,
+      "defaulters_caught_pct": 0.4836
+    },
+    "scorecard": {
+      "approval_rate": 0.8,
+      "cutoff_pd": 0.1216,
+      "bad_rate_approved": 0.0467,
+      "expected_loss_pct_of_book": 0.02,
+      "realised_loss_pct_of_book": 0.0204,
+      "defaulters_caught_pct": 0.5373
+    }
+  },
+  "policy_cutoff_pd": 0.1472,
+  "fairness_gender_approval_ratio_min_over_max": 0.918,
+  "fairness_age_band_approval_ratio_min_over_max": 0.745,
+  "top10_shap": {
+    "app_ext_mean": 0.3592,
+    "inst_total_paid": 0.1272,
+    "app_ext1": 0.1067,
+    "app_credit_term": 0.103,
+    "pos_mean_future_inst": 0.101,
+    "app_organization_type": 0.0987,
+    "bur_mean_debt_ratio": 0.0984,
+    "app_ltv": 0.0966,
+    "app_ext3": 0.0942,
+    "app_ext2": 0.0936
+  }
+}

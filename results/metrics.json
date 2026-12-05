@@ -1,0 +1,87 @@
+{
+  "split": {
+    "train": 215257,
+    "valid": 46127,
+    "test": 46127
+  },
+  "models": {
+    "WoE logistic scorecard": {
+      "all": {
+        "auc": 0.7692,
+        "gini": 0.5384,
+        "ks": 0.4077,
+        "brier": 0.0673,
+        "n": 46127,
+        "bad_rate": 0.0807
+      },
+      "new_to_credit": {
+        "auc": 0.7591,
+        "gini": 0.5182,
+        "ks": 0.3893,
+        "brier": 0.079,
+        "n": 6572,
+        "bad_rate": 0.0959
+      }
+    },
+    "LightGBM \u2014 application only": {
+      "all": {
+        "auc": 0.7682,
+        "gini": 0.5363,
+        "ks": 0.4022,
+        "brier": 0.0674,
+        "n": 46127,
+        "bad_rate": 0.0807
+      },
+      "new_to_credit": {
+        "auc": 0.7537,
+        "gini": 0.5074,
+        "ks": 0.3903,
+        "brier": 0.0786,
+        "n": 6572,
+        "bad_rate": 0.0959
+      },
+      "n_features": 33,
+      "trees": 597
+    },
+    "LightGBM \u2014 + bureau": {
+      "all": {
+        "auc": 0.7734,
+        "gini": 0.5467,
+        "ks": 0.4086,
+        "brier": 0.067,
+        "n": 46127,
+        "bad_rate": 0.0807
+      },
+      "new_to_credit": {
+        "auc": 0.7542,
+        "gini": 0.5085,
+        "ks": 0.3803,
+        "brier": 0.0786,
+        "n": 6572,
+        "bad_rate": 0.0959
+      },
+      "n_features": 44,
+      "trees": 530
+    },
+    "LightGBM \u2014 + repayment behaviour (full)": {
+      "all": {
+        "auc": 0.7871,
+        "gini": 0.5742,
+        "ks": 0.4373,
+        "brier": 0.066,
+        "n": 46127,
+        "bad_rate": 0.0807
+      },
+      "new_to_credit": {
+        "auc": 0.7847,
+        "gini": 0.5694,
+        "ks": 0.416,
+        "brier": 0.0767,
+        "n": 6572,
+        "bad_rate": 0.0959
+      },
+      "n_features": 69,
+      "trees": 1009
+    }
+  }
+}

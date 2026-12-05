@@ -1,0 +1,9 @@
+lightgbm>=4.3
+shap>=0.45
+scikit-learn>=1.4
+pandas>=2.1
+pyarrow
+numpy
+matplotlib
+streamlit>=1.40
+joblib
