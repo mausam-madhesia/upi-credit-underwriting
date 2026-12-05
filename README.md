@@ -6,7 +6,7 @@ A credit-scoring and decision engine for **new-to-credit** borrowers: people a l
 - **Decisions:** approve or decline at a policy cut-off set from the lender's risk appetite, with SHAP reason codes for each decision ("why was I declined?").
 - **Risk dashboard:** the trade-off between approval rate and default rate / expected loss, a calibration table, and a fairness audit.
 - **UPI / Account Aggregator module:** turns an AA-style bank statement into cash-flow features, model inputs and policy rules. **All UPI/AA data in this repo is synthetic**, because there is no public labelled UPI lending dataset.
-- **Demo:** Streamlit console for **"Kredo", a fictional lender**. Run it with `streamlit run app.py`.
+- **Live demo:** https://kredo-underwriting.streamlit.app — Streamlit console for **"Kredo", a fictional lender**. Run it with `streamlit run app.py`.
 
 > Kredo is a made-up name used for the demo. This project is not affiliated with, deployed at, or used by any real lender.
 
