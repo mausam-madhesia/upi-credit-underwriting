@@ -91,6 +91,7 @@ src/decision.py          Engine: PD → decision + reason codes
 src/upi_aa.py            SYNTHETIC AA/UPI generator, cash-flow features, overlay rules
 src/make_charts.py       charts in docs/
 app.py                   Streamlit console
+docs/one_pager.pdf       1-page summary
 results/                 all metrics as CSV/JSON
 models/                  trained LightGBM + scorecard
 ```
